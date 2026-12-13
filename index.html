@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doce Estouro Pipoca Gourmet · Pipoca no Balde, Lembrancinhas &amp; Doces Artesanais</title>
+  <meta name="description" content="Doce Estouro Pipoca Gourmet (@doceestourooficial) — Pipocas produzidas com milho mushroom caramelizadas, Pipoca no Balde com 2 recheios cremosos (250ml, 500ml, 1L), Balas de Brigadeiro Gourmet, Mini Donuts e Lembrancinhas Personalizadas a partir de R$ 4,80.">
+  <meta property="og:title" content="Doce Estouro Pipoca Gourmet · Feita com amor e sabor">
+  <meta property="og:description" content="Monte sua Pipoca no Balde com 2 recheios cremosos ou personalize suas lembrancinhas de festa com qualquer tema.">
+  <meta property="og:image" content="assets/img/baldes-dupla.jpg">
+  <meta name="theme-color" content="#C83222">
+  <link rel="icon" type="image/png" href="assets/img/logo-doce-estouro.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-msg">Pipocas feitas com <strong>milho mushroom caramelizado</strong> · Delivery personalizado e lembrancinhas para festa em todo tema</span>
+    <a href="#" class="topbar-link wa-direct">Pedir pelo WhatsApp (14) 99749-3970 →</a>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav-inner">
+    <a href="#inicio" class="brand" aria-label="Doce Estouro Pipoca Gourmet">
+      <img src="assets/img/logo-doce-estouro.png" alt="Logo Doce Estouro Pipocas Gourmet" class="brand-logo">
+      <div class="brand-text">
+        <span class="brand-name">Doce Estouro</span>
+        <span class="brand-sub">Pipocas Gourmet</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#montar-balde">Monte seu Balde</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#diferencial">Milho Mushroom</a>
+      <a href="#lembrancinhas">Lembrancinhas</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#elogios">Elogios</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button type="button" class="bag-btn" id="openBagBtn" aria-label="Abrir sacola do pedido">
+        <span>Sacola</span>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+      <a href="#montar-balde" class="btn btn-red btn-sm">Pedir Agora</a>
+      <button type="button" class="burger" id="burgerBtn" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-top">
+    <div class="brand">
+      <img src="assets/img/logo-doce-estouro.png" alt="Doce Estouro" class="brand-logo">
+      <div class="brand-text">
+        <span class="brand-name" style="color:#FFF6EA">Doce Estouro</span>
+        <span class="brand-sub" style="color:#F4C85E">Pipocas Gourmet</span>
+      </div>
+    </div>
+    <button type="button" class="mm-close" id="mmClose" aria-label="Fechar menu">×</button>
+  </div>
+  <nav class="mm-links">
+    <a href="#montar-balde">Monte seu Balde</a>
+    <a href="#cardapio">Cardápio Completo</a>
+    <a href="#diferencial">Milho Mushroom</a>
+    <a href="#lembrancinhas">Lembrancinhas de Festa</a>
+    <a href="#galeria">Galeria de Fotos</a>
+    <a href="#elogios">Elogios Reais</a>
+    <a href="#faq">Perguntas Frequentes</a>
+  </nav>
+  <a href="#" class="btn btn-gold btn-block wa-direct">Chamar no WhatsApp (14) 99749-3970 →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Doce Estouro Pipoca Gourmet · @doceestourooficial</span>
+      <h1>
+        Pipoca gourmet que <em>derrete</em> no primeiro estouro.
+      </h1>
+      <p class="hero-lead">
+        Milho mushroom crocante e caramelizado, banhado em dois recheios cremosos no seu balde — além de balas de brigadeiro gourmet, mini donuts e lembrancinhas feitas sob medida para a sua festa.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#montar-balde" class="btn btn-red">Montar meu Balde agora →</a>
+        <a href="#lembrancinhas" class="btn btn-outline">Orçar Lembrancinhas</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong data-count="2693">2.693</strong>
+          <span>seguidores apaixonados</span>
+        </div>
+        <div class="hero-stat">
+          <strong data-count="162">162</strong>
+          <span>delícias publicadas</span>
+        </div>
+        <div class="hero-stat">
+          <strong>7 sabores</strong>
+          <span>de recheios cremosos</span>
+        </div>
+        <div class="hero-stat">
+          <strong>R$ 4,80</strong>
+          <span>a partir em lembrancinhas</span>
+        </div>
+      </div>
+
+      <div class="story-strip-wrap">
+        <div class="story-strip-label">
+          <span>Destaques do Instagram</span>
+          <span class="script-note" style="font-size:1.15rem">toque para ver</span>
+        </div>
+        <div class="story-bar" aria-label="Destaques Doce Estouro">
+          <button type="button" class="story-pill" data-story="0">
+            <span class="sp-ring"><img src="assets/img/baldes-dupla.jpg" alt="Pipoca no balde"></span>
+            <small>Pipoca no balde</small>
+          </button>
+          <button type="button" class="story-pill" data-story="1">
+            <span class="sp-ring"><img src="assets/img/story-sabores-balde.jpg" alt="7 Recheios"></span>
+            <small>7 Recheios</small>
+          </button>
+          <button type="button" class="story-pill" data-story="2">
+            <span class="sp-ring"><img src="assets/img/lembrancinha-cones-coloridos.jpg" alt="Lembrancinhas"></span>
+            <small>Lembrancinhas</small>
+          </button>
+          <button type="button" class="story-pill" data-story="3">
+            <span class="sp-ring"><img src="assets/img/balas-gourmet-dupla.jpg" alt="Balas e Donuts"></span>
+            <small>Balas &amp; Donuts</small>
+          </button>
+          <button type="button" class="story-pill" data-story="4">
+            <span class="sp-ring"><img src="assets/img/depoimento-whatsapp.jpg" alt="Feedbacks"></span>
+            <small>Feedbacks</small>
+          </button>
+          <button type="button" class="story-pill" data-story="5">
+            <span class="sp-ring"><img src="assets/img/kit-natal-lacos.jpg" alt="Datas Especiais"></span>
+            <small>Datas Especiais</small>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- VITRINE CINÉTICA DE FOTOS REAIS -->
+    <div class="hero-visual" aria-label="Vitrine de fotos reais Doce Estouro">
+      <div class="hv-col hv-up">
+        <img src="assets/img/baldes-dupla.jpg" alt="Baldes de Pipoca Gourmet Doce Estouro Ninho com Nutella e Pistache">
+        <img src="assets/img/pipoca-morango-ninho.jpg" alt="Pipoca gourmet sabor Morango com Leite Ninho">
+        <img src="assets/img/pote-brigadeiro-laco.jpg" alt="Pote de Bala de Brigadeiro Gourmet com laço">
+        <img src="assets/img/lembrancinha-cones-coloridos.jpg" alt="Cones lembrancinhas com laços de cetim">
+        <img src="assets/img/baldes-dupla.jpg" alt="">
+        <img src="assets/img/pipoca-morango-ninho.jpg" alt="">
+        <img src="assets/img/pote-brigadeiro-laco.jpg" alt="">
+        <img src="assets/img/lembrancinha-cones-coloridos.jpg" alt="">
+      </div>
+      <div class="hv-col hv-down">
+        <img src="assets/img/pistache-chocolate-macro.jpg" alt="Detalhe cremoso de creme de pistache e chocolate">
+        <img src="assets/img/balas-gourmet-dupla.jpg" alt="Balas Gourmet Tradicional e Leite Ninho">
+        <img src="assets/img/lembrancinha-minnie.jpg" alt="Lembrancinhas personalizadas tema Minnie Rosa">
+        <img src="assets/img/mini-donuts.jpg" alt="Mini donuts artesanais confeitados">
+        <img src="assets/img/pistache-chocolate-macro.jpg" alt="">
+        <img src="assets/img/balas-gourmet-dupla.jpg" alt="">
+        <img src="assets/img/lembrancinha-minnie.jpg" alt="">
+        <img src="assets/img/mini-donuts.jpg" alt="">
+      </div>
+      <div class="hv-col hv-up-slow">
+        <img src="assets/img/baldes-pistache-topo.jpg" alt="Baldes de pipoca com creme de pistache e ninho">
+        <img src="assets/img/pipoca-ninho-laco-verde.jpg" alt="Pipoca gourmet Leite Ninho com laço verde">
+        <img src="assets/img/kit-natal-lacos.jpg" alt="Kit presenteável Doce Estouro com laços vermelhos">
+        <img src="assets/img/lembrancinha-buque-kraft.jpg" alt="Lembrancinhas buquê artesanal com flores">
+        <img src="assets/img/baldes-pistache-topo.jpg" alt="">
+        <img src="assets/img/pipoca-ninho-laco-verde.jpg" alt="">
+        <img src="assets/img/kit-natal-lacos.jpg" alt="">
+        <img src="assets/img/lembrancinha-buque-kraft.jpg" alt="">
+      </div>
+
+      <div class="hero-seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <path id="sealCircle" d="M100,100 m-75,0 a75,75 0 1,1 150,0 a75,75 0 1,1 -150,0"/>
+          </defs>
+          <text><textPath href="#sealCircle">• MILHO MUSHROOM • FEITA COM AMOR • DOCE ESTOURO </textPath></text>
+        </svg>
+        <img src="assets/img/logo-doce-estouro.png" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Pipoca no Balde 250ml, 500ml e 1 Litro</span><i>✦</i>
+    <span>Creme de Ninho + Nutella</span><i>✦</i>
+    <span>Creme de Pistache</span><i>✦</i>
+    <span>Novo: Creme de Brigadeiro &amp; Beijinho</span><i>✦</i>
+    <span>Kinder Bueno &amp; Creme de Avelã</span><i>✦</i>
+    <span>Balas de Brigadeiro Gourmet</span><i>✦</i>
+    <span>Mini Donuts Artesanais</span><i>✦</i>
+    <span>Lembrancinhas a partir de R$ 4,80</span><i>✦</i>
+    <span>Pipoca no Balde 250ml, 500ml e 1 Litro</span><i>✦</i>
+    <span>Creme de Ninho + Nutella</span><i>✦</i>
+    <span>Creme de Pistache</span><i>✦</i>
+    <span>Novo: Creme de Brigadeiro &amp; Beijinho</span><i>✦</i>
+    <span>Kinder Bueno &amp; Creme de Avelã</span><i>✦</i>
+    <span>Balas de Brigadeiro Gourmet</span><i>✦</i>
+    <span>Mini Donuts Artesanais</span><i>✦</i>
+    <span>Lembrancinhas a partir de R$ 4,80</span><i>✦</i>
+  </div>
+</div>
+
+<!-- CONSTRUTOR INTERATIVO: MONTE SUA PIPOCA NO BALDE -->
+<section class="builder-sec section" id="montar-balde">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Estrela da casa · Cremosa, recheada e irresistível</span>
+      <h2>Monte sua <em>Pipoca no Balde</em> do seu jeito</h2>
+      <p>Escolha o tamanho ideal (250ml, 500ml ou 1 Litro) e combine <strong>2 recheios cremosos</strong> sobre nossa pipoca mushroom caramelizada.</p>
+    </div>
+
+    <div class="builder-layout">
+      <!-- Preview vivo -->
+      <aside class="builder-preview reveal">
+        <div class="bp-photo-frame">
+          <img id="builderImg" src="assets/img/baldes-dupla.jpg" alt="Preview do seu Balde de Pipoca Gourmet Doce Estouro">
+          <span class="bp-badge-size" id="builderSizeBadge">500 ml · Campeão de vendas</span>
+          <span class="bp-badge-delivery" id="builderDeliveryBadge">Delivery personalizado</span>
+        </div>
+
+        <div class="bp-summary">
+          <span class="script-note" style="font-size:1.3rem">sua combinação atual:</span>
+          <h3 id="builderTitle">Balde 500 ml — Ninho + Nutella</h3>
+
+          <div class="bp-swatches" id="builderSwatches"></div>
+
+          <div class="bp-meta">
+            <div class="bp-meta-info">
+              <small>Base artesanal</small>
+              <strong>Milho Mushroom Caramelizado</strong>
+            </div>
+            <div class="qty-stepper" aria-label="Quantidade de baldes">
+              <button type="button" id="qtyMinus" aria-label="Diminuir quantidade">−</button>
+              <span id="builderQty">1</span>
+              <button type="button" id="qtyPlus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+
+          <div class="bp-actions">
+            <button type="button" class="btn btn-red btn-block" id="addBucketToBagBtn">
+              + Adicionar Balde à Sacola
+            </button>
+            <a href="#" class="btn btn-gold btn-block" id="directBucketWaBtn">
+              Pedir este Balde direto no WhatsApp →
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Controles passo a passo -->
+      <div class="builder-controls">
+        <!-- Passo 1: Tamanho -->
+        <div class="bc-step reveal">
+          <div class="bc-step-head">
+            <div class="bc-step-title">
+              <span class="bc-num">1</span>
+              <h4>Escolha o tamanho do balde</h4>
+            </div>
+            <span class="bc-hint">Lacrado e fresquinho</span>
+          </div>
+          <div class="size-grid" id="sizeGrid">
+            <button type="button" class="size-card" data-size="250 ml" data-note="Ideal para matar a vontade">
+              <span class="sc-tag">Individual</span>
+              <strong>250 ml</strong>
+              <small>Na medida para uma pessoa</small>
+            </button>
+            <button type="button" class="size-card active" data-size="500 ml" data-note="Campeão de vendas">
+              <span class="sc-tag">O mais pedido</span>
+              <strong>500 ml</strong>
+              <small>Super recheado para saborear</small>
+            </button>
+            <button type="button" class="size-card" data-size="1 Litro" data-note="Para dividir ou presentear">
+              <span class="sc-tag">Família</span>
+              <strong>1 Litro</strong>
+              <small>Farto para compartilhar</small>
+            </button>
+          </div>
+        </div>
+
+        <!-- Passo 2: 2 Recheios Cremosos -->
+        <div class="bc-step reveal">
+          <div class="bc-step-head">
+            <div class="bc-step-title">
+              <span class="bc-num">2</span>
+              <h4>Escolha 2 recheios cremosos</h4>
+            </div>
+            <span class="bc-hint" id="selectedCountLabel">2 de 2 escolhidos</span>
+          </div>
+
+          <div class="combos-row" aria-label="Combos sugeridos">
+            <button type="button" class="combo-chip" data-combo="Creme de Ninho,Creme de Nutella">Combo Ninho + Nutella</button>
+            <button type="button" class="combo-chip" data-combo="Creme de Pistache,Creme de Ninho">Pistache + Ninho</button>
+            <button type="button" class="combo-chip" data-combo="Creme de Kinder Bueno,Creme de Nutella">Kinder + Nutella</button>
+            <button type="button" class="combo-chip" data-combo="Creme de Brigadeiro,Creme de Beijinho">Casadinho Novo</button>
+          </div>
+
+          <div class="flavors-grid" id="flavorsGrid"></div>
+        </div>
+
+        <!-- Passo 3: Entrega / Embalagem -->
+        <div class="bc-step reveal">
+          <div class="bc-step-head">
+            <div class="bc-step-title">
+              <span class="bc-num">3</span>
+              <h4>Como você prefere receber?</h4>
+            </div>
+            <span class="bc-hint">Sob encomenda</span>
+          </div>
+          <div class="delivery-row" id="deliveryRow">
+            <button type="button" class="deliv-btn active" data-delivery="Delivery personalizado">Delivery personalizado</button>
+            <button type="button" class="deliv-btn" data-delivery="Retirada combinada">Retirada combinada</button>
+            <button type="button" class="deliv-btn" data-delivery="Embalagem para presente">Para presente</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARDÁPIO COMPLETO -->
+<section class="section" id="cardapio">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Cardápio Doce Estouro</span>
+      <h2>Muito além do balde: <em>sabores para todo momento</em></h2>
+      <p>Adicione qualquer item à sua sacola e envie o pedido pronto para o nosso WhatsApp com um clique.</p>
+    </div>
+
+    <div class="menu-tabs" role="tablist" aria-label="Categorias do cardápio">
+      <button type="button" class="menu-tab active" data-cat="all">Todos os destaques</button>
+      <button type="button" class="menu-tab" data-cat="balde">Pipoca no Balde</button>
+      <button type="button" class="menu-tab" data-cat="gourmet">Pipocas Gourmet</button>
+      <button type="button" class="menu-tab" data-cat="balas">Balas de Brigadeiro</button>
+      <button type="button" class="menu-tab" data-cat="donuts">Mini Donuts</button>
+      <button type="button" class="menu-tab" data-cat="datas">Datas Especiais</button>
+    </div>
+
+    <div class="menu-panel active" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- DIFERENCIAL: MILHO MUSHROOM -->
+<section class="dark-sec section" id="diferencial">
+  <div class="container craft-grid">
+    <div class="craft-triptych reveal">
+      <figure>
+        <img src="assets/img/pipoca-morango-ninho.jpg" alt="Pipoca mushroom gourmet de Morango com Ninho">
+        <figcaption>Milho Mushroom Gigante</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/pistache-chocolate-macro.jpg" alt="Camada generosa de chocolate e pistache triturado">
+        <figcaption>Recheios Cremosos Reais</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/pipoca-ninho-laco-verde.jpg" alt="Saquinhos de pipoca Leite Ninho com laço de cetim">
+        <figcaption>Acabamento de Presente</figcaption>
+      </figure>
+    </div>
+
+    <div class="craft-copy">
+      <span class="eyebrow on-dark">O segredo do estouro perfeito</span>
+      <span class="script-note on-dark" style="display:block;margin-bottom:6px">feita com amor e sabor</span>
+      <h2>Por que o <em>milho mushroom</em> muda tudo?</h2>
+      <p style="color:var(--cream-muted);margin:14px 0 0">
+        Ao contrário da pipoca comum, o milho mushroom estoura em formato arredondado e robusto. Isso cria a casquinha caramelizada perfeita para segurar coberturas nobres, leite Ninho e cremes sem perder a crocância.
+      </p>
+
+      <div class="pillars-list">
+        <div class="pillar-item reveal">
+          <span class="pillar-num">01</span>
+          <h4>Formato Redondo &amp; Crocante</h4>
+          <p>Não esfarela fácil: cada unidade abraça o caramelo e o creme de forma uniforme.</p>
+        </div>
+        <div class="pillar-item reveal">
+          <span class="pillar-num">02</span>
+          <h4>Caramelização Artesanal</h4>
+          <p>Ponto exato de caramelo dourado em pequenos lotes para garantir sabor e frescor.</p>
+        </div>
+        <div class="pillar-item reveal">
+          <span class="pillar-num">03</span>
+          <h4>7 Recheios Generosos</h4>
+          <p>Ninho, Nutella, Pistache, Brigadeiro, Beijinho, Creme de Avelã e Kinder Bueno.</p>
+        </div>
+        <div class="pillar-item reveal">
+          <span class="pillar-num">04</span>
+          <h4>Delivery &amp; Presentes</h4>
+          <p>Embalagens seladas, laços de cetim e tags personalizadas prontas para emocionar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEMBRANCINHAS PERSONALIZADAS & SIMULADOR DE FESTA -->
+<section class="favors-sec section" id="lembrancinhas">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Lembrancinhas personalizadas · Fazemos qualquer tema</span>
+      <h2>Sua festa merece uma lembrancinha <em>comestível e memorável</em></h2>
+      <p>Saquinhos com laço de cetim, cones personalizados, buquês artesanais, pipoqueiras temáticas e potinhos gourmet <strong>a partir de R$ 4,80</strong>.</p>
+    </div>
+
+    <div class="favors-showcase reveal">
+      <div class="favor-tile">
+        <img src="assets/img/lembrancinha-cones-coloridos.jpg" alt="Cones personalizados com laços vermelho, azul e amarelo">
+        <span>Cones Temáticos</span>
+      </div>
+      <div class="favor-tile">
+        <img src="assets/img/lembrancinha-minnie.jpg" alt="Pipoqueiras personalizadas Minnie com laço rosa">
+        <span>Caixinhas &amp; Pipoqueiras</span>
+      </div>
+      <div class="favor-tile">
+        <img src="assets/img/lembrancinha-buque-kraft.jpg" alt="Buquês kraft com flores secas e pipoca Ninho">
+        <span>Buquê Kraft Floral</span>
+      </div>
+      <div class="favor-tile">
+        <img src="assets/img/lembrancinha-laco-lilas.jpg" alt="Lembrancinha com laço de cetim lilás personalizado">
+        <span>Saquinhos com Cetim</span>
+      </div>
+      <div class="favor-tile">
+        <img src="assets/img/lembrancinha-kits-elegantes.jpg" alt="Sacolinhas brancas com laço marinho e kraft com laço verde">
+        <span>Kits Corporativos &amp; Batizado</span>
+      </div>
+      <div class="favor-tile">
+        <img src="assets/img/pote-brigadeiro-laco.jpg" alt="Potinho de vidro com laço e balas de brigadeiro">
+        <span>Potinhos com Laço</span>
+      </div>
+    </div>
+
+    <!-- Simulador Interativo -->
+    <div class="sim-layout reveal">
+      <div class="sim-info">
+        <div>
+          <span class="eyebrow on-dark">Orçamento rápido de festa</span>
+          <h2>Calcule suas lembrancinhas em <em>30 segundos</em></h2>
+          <p style="color:var(--cream-muted);margin:12px 0 0">Personalizamos a tag, a fita de cetim e o tema exato da sua festa — infantil, 15 anos, casamento, chá de bebê, Dia dos Professores ou evento corporativo.</p>
+        </div>
+
+        <div class="sim-price-banner">
+          <small>Estimativa inicial (a partir de R$ 4,80 / un.)</small>
+          <strong id="simTotalEstimate">A partir de R$ 240,00</strong>
+          <p id="simSummaryLine">50 unidades · Saquinho c/ Laço de Cetim · Aniversário Infantil</p>
+        </div>
+
+        <ul class="sim-perks">
+          <li>Tag personalizada com nome, idade ou logo da empresa</li>
+          <li>Laços de cetim na paleta exata da sua decoração</li>
+          <li>Produção fresca na semana do evento para máxima crocância</li>
+        </ul>
+      </div>
+
+      <form class="sim-form" id="favorSimForm">
+        <label class="fl">1. Ocasião / Evento</label>
+        <div class="chip-group" id="simOccasionChips">
+          <button type="button" class="s-chip active" data-val="Aniversário Infantil">Aniversário Infantil</button>
+          <button type="button" class="s-chip" data-val="Chá de Bebê / Maternidade">Chá de Bebê</button>
+          <button type="button" class="s-chip" data-val="Casamento / Batizado">Casamento / Batizado</button>
+          <button type="button" class="s-chip" data-val="Corporativo / Data Especial">Corporativo / Homenagem</button>
+        </div>
+
+        <label class="fl">2. Formato da lembrancinha</label>
+        <div class="chip-group" id="simFormatChips">
+          <button type="button" class="s-chip active" data-val="Saquinho c/ Laço de Cetim" data-unit="4.80">Saquinho c/ Laço</button>
+          <button type="button" class="s-chip" data-val="Cone Personalizado" data-unit="5.90">Cone Personalizado</button>
+          <button type="button" class="s-chip" data-val="Buquê Kraft Floral" data-unit="7.50">Buquê Kraft</button>
+          <button type="button" class="s-chip" data-val="Pipoqueira / Caixinha Temática" data-unit="8.90">Pipoqueira Temática</button>
+        </div>
+
+        <div class="range-wrap">
+          <div class="range-head">
+            <label class="fl" for="simQtyRange" style="margin:0">3. Quantidade estimada</label>
+            <strong id="simQtyOut">50 unidades</strong>
+          </div>
+          <input type="range" id="simQtyRange" min="20" max="300" step="5" value="50">
+        </div>
+
+        <div class="form-grid2">
+          <div>
+            <label class="fl" for="simTheme">Tema ou cores da festa</label>
+            <input type="text" id="simTheme" class="field" placeholder="Ex: Minnie Rosa, Dourado, Safari...">
+          </div>
+          <div>
+            <label class="fl" for="simFlavor">Sabor preferido</label>
+            <select id="simFlavor" class="field">
+              <option value="Leite Ninho (sucesso absoluto)">Leite Ninho (sucesso absoluto)</option>
+              <option value="Choconinho / Chocolate">Choconinho / Chocolate</option>
+              <option value="Morango com Ninho">Morango com Ninho</option>
+              <option value="Caramelo Tradicional">Caramelo Tradicional</option>
+              <option value="Bala de Brigadeiro Gourmet">Bala de Brigadeiro Gourmet</option>
+              <option value="Misto / A definir">Misto / A definir</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid2">
+          <div>
+            <label class="fl" for="simName">Seu nome</label>
+            <input type="text" id="simName" class="field" placeholder="Como podemos te chamar?" required>
+          </div>
+          <div>
+            <label class="fl" for="simDate">Data da festa</label>
+            <input type="date" id="simDate" class="field">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-red btn-block">Solicitar Orçamento Personalizado no WhatsApp →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA FILTRÁVEL + LIGHTBOX -->
+<section class="gallery-sec section" id="galeria">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Produções reais @doceestourooficial</span>
+      <h2>Cada detalhe pensado para <em>dar água na boca</em></h2>
+      <p>Toque em qualquer foto para ampliar e pedir direto pelo WhatsApp.</p>
+    </div>
+
+    <div class="gallery-filters" role="tablist">
+      <button type="button" class="gal-filter active" data-filter="all">Todas (18)</button>
+      <button type="button" class="gal-filter" data-filter="balde">Pipoca no Balde</button>
+      <button type="button" class="gal-filter" data-filter="gourmet">Pipocas &amp; Balas</button>
+      <button type="button" class="gal-filter" data-filter="lembrancinhas">Lembrancinhas</button>
+      <button type="button" class="gal-filter" data-filter="especiais">Donuts &amp; Datas</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- PROVA SOCIAL REAL -->
+<section class="proof-sec section" id="elogios">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Quem pede uma vez, vira fã</span>
+      <h2>Elogios reais de quem <em>provou e pediu mais</em></h2>
+    </div>
+
+    <div class="proof-layout">
+      <div class="t-slider reveal">
+        <div class="t-viewport">
+          <div class="t-track" id="tTrack">
+            <figure class="t-card">
+              <div class="t-stars">★★★★★</div>
+              <blockquote>“Só pra falar que amamos a pipoca, Jesus maravilhoso. Agora quero provar os outros 😍”</blockquote>
+              <figcaption>
+                <strong>Cliente real · WhatsApp</strong>
+                <small>Balde Ninho com Nutella · Feedback enviado às 11:56</small>
+              </figcaption>
+            </figure>
+            <figure class="t-card">
+              <div class="t-stars">★★★★★</div>
+              <blockquote>“A combinação de Pistache com Ninho no balde é surreal de cremosa. E a pipoca continua crocante do começo ao fim!”</blockquote>
+              <figcaption>
+                <strong>Encomenda Delivery</strong>
+                <small>Pipoca no Balde 500 ml · 2 recheios cremosos</small>
+              </figcaption>
+            </figure>
+            <figure class="t-card">
+              <div class="t-stars">★★★★★</div>
+              <blockquote>“As lembrancinhas vieram com os laços exatos da festa da minha filha e todos os convidados perguntaram quem fez.”</blockquote>
+              <figcaption>
+                <strong>Mãe da aniversariante</strong>
+                <small>Cones e pipoqueiras personalizadas</small>
+              </figcaption>
+            </figure>
+            <figure class="t-card">
+              <div class="t-stars">★★★★★</div>
+              <blockquote>“As balas de brigadeiro gourmet e os kits de presente derretem na boca. Capricho absurdo em cada etiqueta.”</blockquote>
+              <figcaption>
+                <strong>Presente Dia dos Professores</strong>
+                <small>Potes decorados e balas gourmet</small>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="t-controls">
+          <button type="button" class="t-arrow" id="tPrev" aria-label="Depoimento anterior">←</button>
+          <div class="t-dots" id="tDots"></div>
+          <button type="button" class="t-arrow" id="tNext" aria-label="Próximo depoimento">→</button>
+        </div>
+      </div>
+
+      <div class="proof-cards reveal">
+        <div class="proof-shot">
+          <div class="proof-shot-head">
+            <span>Print real no WhatsApp</span>
+            <i>verificado</i>
+          </div>
+          <img src="assets/img/depoimento-whatsapp.jpg" alt="Print real de cliente elogiando a pipoca Ninho com Nutella da Doce Estouro no WhatsApp">
+        </div>
+        <div class="proof-shot">
+          <div class="proof-shot-head">
+            <span>Delivery recebido</span>
+            <i>cliente real</i>
+          </div>
+          <img src="assets/img/sacola-delivery.jpg" alt="Sacola kraft de delivery Doce Estouro recebida por cliente">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO PEDIR -->
+<section class="section" style="padding-top:20px">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Simples e rápido</span>
+      <h2>Como fazer sua <em>encomenda hoje</em></h2>
+    </div>
+    <div class="steps-row">
+      <article class="step-box reveal">
+        <span class="step-num">1</span>
+        <h4>Monte no site</h4>
+        <p>Escolha seu Balde (250ml, 500ml ou 1 Litro), selecione seus 2 recheios favoritos ou adicione balas, donuts e lembrancinhas na Sacola.</p>
+      </article>
+      <article class="step-box reveal">
+        <span class="step-num">2</span>
+        <h4>Envie no WhatsApp</h4>
+        <p>Com um clique, todo o seu pedido (ou orçamento de festa) vai formatado para o nosso WhatsApp (14) 99749-3970 sem digitar nada.</p>
+      </article>
+      <article class="step-box reveal">
+        <span class="step-num">3</span>
+        <h4>Receba fresquinho</h4>
+        <p>Preparamos na hora com milho mushroom caramelizado e entregamos via delivery personalizado ou combinamos a retirada.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="insta-sec">
+  <div class="container">
+    <div class="insta-head">
+      <div class="insta-profile">
+        <img src="assets/img/logo-doce-estouro.png" alt="Avatar @doceestourooficial">
+        <div>
+          <strong>@doceestourooficial</strong>
+          <small>2.693 seguidores · 162 posts · Pipoca feita com amor e sabor</small>
+        </div>
+      </div>
+      <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener" class="btn btn-red btn-sm">
+        Seguir no Instagram →
+      </a>
+    </div>
+
+    <div class="insta-grid">
+      <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener" class="insta-tile">
+        <img src="assets/img/baldes-dupla.jpg" alt="Pipoca no balde">
+      </a>
+      <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener" class="insta-tile">
+        <img src="assets/img/baldes-pistache-topo.jpg" alt="Baldes de pistache e ninho">
+      </a>
+      <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener" class="insta-tile">
+        <img src="assets/img/pipoca-morango-ninho.jpg" alt="Pipoca morango com ninho">
+      </a>
+      <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener" class="insta-tile">
+        <img src="assets/img/balas-gourmet-dupla.jpg" alt="Balas de brigadeiro gourmet">
+      </a>
+      <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener" class="insta-tile">
+        <img src="assets/img/lembrancinha-cones-coloridos.jpg" alt="Cones personalizados">
+      </a>
+      <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener" class="insta-tile">
+        <img src="assets/img/mini-donuts.jpg" alt="Mini donuts artesanais">
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container faq-grid">
+    <div>
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Tudo o que você <em>precisa saber</em> antes de pedir</h2>
+      <p style="color:var(--ink-muted);margin:14px 0 24px">Ficou com alguma dúvida sobre sabores, personalização ou entrega? Nossa equipe responde rapidinho no WhatsApp.</p>
+      <a href="#" class="btn btn-red wa-direct">Tirar dúvida no WhatsApp →</a>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item reveal" open>
+        <summary>Como funcionam as encomendas de Pipoca no Balde?</summary>
+        <p>Trabalhamos sob encomenda para garantir que cada balde saia fresquinho e super crocante. Você escolhe entre 250 ml, 500 ml ou 1 Litro e combina até 2 recheios cremosos (Ninho, Nutella, Pistache, Brigadeiro, Beijinho, Creme de Avelã ou Kinder Bueno).</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Qual a antecedência ideal para lembrancinhas personalizadas?</summary>
+        <p>Para festas e eventos personalizados, recomendamos fechar sua data com 10 a 20 dias de antecedência para criarmos as artes das tags, escolhermos os laços de cetim nas cores da festa e garantirmos vaga na agenda. Consulte também nossa disponibilidade da semana!</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Vocês fazem lembrancinhas em qualquer tema e ocasião?</summary>
+        <p>Sim! Fazemos aniversários infantis (Minnie, Smurfs e qualquer personagem), chás de bebê, casamentos, batizados, eventos corporativos, Dia dos Professores e Natal, a partir de R$ 4,80 por unidade (consulte quantidade mínima).</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>A pipoca gourmet mantém a crocância por quanto tempo?</summary>
+        <p>Por ser produzida com milho mushroom caramelizado e embalada com selagem cuidadosa, nossa pipoca em saquinhos lacrados mantém a crocância por vários dias em local fresco e seco. Já a Pipoca no Balde é recomendada consumir no mesmo dia ou em até 48h para aproveitar toda a cremosidade.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Vocês fazem entrega ou retirada?</summary>
+        <p>Trabalhamos com delivery personalizado e também com retirada combinada no horário agendado pelo WhatsApp (14) 99749-3970.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Além da pipoca, o que mais posso incluir no meu pedido?</summary>
+        <p>Temos Balas de Brigadeiro Gourmet (nos sabores Tradicional e Leite Ninho, em potes selados ou potes de vidro com laço), Mini Donuts confeitados e recheados para mesa de docinhos, e kits presenteáveis para datas comemorativas.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final-cta">
+  <div class="fc-mosaic" aria-hidden="true">
+    <img src="assets/img/baldes-dupla.jpg" alt="">
+    <img src="assets/img/pipoca-morango-ninho.jpg" alt="">
+    <img src="assets/img/balas-gourmet-dupla.jpg" alt="">
+    <img src="assets/img/lembrancinha-cones-coloridos.jpg" alt="">
+  </div>
+  <div class="container fc-inner">
+    <span class="script-note on-dark">pipoca feita com amor e sabor</span>
+    <h2>Pronta para garantir o seu <em>estouro de sabor</em> hoje?</h2>
+    <p>Fale agora com a Doce Estouro, consulte os sabores da semana ou reserve a data da sua festa antes que a agenda feche.</p>
+    <div class="fc-actions">
+      <a href="#montar-balde" class="btn btn-gold">Montar meu Balde</a>
+      <a href="#" class="btn btn-red wa-direct">Chamar no WhatsApp (14) 99749-3970 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <img src="assets/img/logo-doce-estouro.png" alt="Doce Estouro Pipoca Gourmet">
+          <div>
+            <strong>Doce Estouro</strong>
+            <small style="color:#F4C85E">Pipocas Gourmet</small>
+          </div>
+        </div>
+        <p style="font-size:0.9rem;margin:0">Pipoca feita com amor e sabor · Milho mushroom caramelizado, delivery personalizado, balas gourmet, mini donuts e lembrancinhas para festas.</p>
+      </div>
+      <div>
+        <h5>Navegação</h5>
+        <div class="footer-links">
+          <a href="#montar-balde">Monte seu Balde</a>
+          <a href="#cardapio">Cardápio completo</a>
+          <a href="#diferencial">Milho Mushroom</a>
+          <a href="#lembrancinhas">Lembrancinhas &amp; Simulador</a>
+          <a href="#galeria">Galeria de fotos</a>
+        </div>
+      </div>
+      <div>
+        <h5>Produtos</h5>
+        <div class="footer-links">
+          <a href="#cardapio">Pipoca no Balde (250ml, 500ml, 1L)</a>
+          <a href="#cardapio">Pipocas Gourmet Ninho &amp; Nutella</a>
+          <a href="#cardapio">Balas de Brigadeiro Gourmet</a>
+          <a href="#cardapio">Mini Donuts Artesanais</a>
+          <a href="#lembrancinhas">Kits &amp; Lembrancinhas</a>
+        </div>
+      </div>
+      <div>
+        <h5>Atendimento Oficial</h5>
+        <div class="footer-links">
+          <a href="#" class="wa-direct">WhatsApp · (14) 99749-3970</a>
+          <a href="https://www.instagram.com/doceestourooficial/" target="_blank" rel="noopener">Instagram · @doceestourooficial</a>
+          <span>Encomendas &amp; Delivery personalizado</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yearNow"></span> Doce Estouro Pipoca Gourmet · Todos os direitos reservados</span>
+      <span>Site demonstrativo desenvolvido sob medida</span>
+    </div>
+  </div>
+</footer>
+
+<!-- GAVETA DE SACOLA (PEDIDO) -->
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="bag-drawer" id="bagDrawer" aria-hidden="true" aria-label="Sacola do pedido">
+  <div class="bd-head">
+    <h3>Sua Sacola Doce Estouro</h3>
+    <button type="button" class="bd-close" id="closeBagBtn" aria-label="Fechar sacola">×</button>
+  </div>
+  <div class="bd-body" id="bagBody"></div>
+  <div class="bd-foot">
+    <input type="text" id="bagCustomerName" class="field" placeholder="Seu nome completo">
+    <select id="bagDeliveryMode" class="field">
+      <option value="Delivery personalizado">Delivery personalizado</option>
+      <option value="Retirada combinada">Retirada combinada</option>
+    </select>
+    <input type="text" id="bagNotes" class="field" placeholder="Observação (ex: tema, endereço ou horário)">
+    <button type="button" class="btn btn-red btn-block" id="sendBagWaBtn">
+      Enviar Pedido no WhatsApp →
+    </button>
+  </div>
+</aside>
+
+<!-- STORY MODAL -->
+<div class="story-modal" id="storyModal" aria-hidden="true">
+  <div class="sm-card">
+    <div class="sm-bars" id="smBars"></div>
+    <div class="sm-top">
+      <div class="sm-author">
+        <img src="assets/img/logo-doce-estouro.png" alt="">
+        <div>
+          <b id="smTitle">Pipoca no Balde</b>
+          <small>@doceestourooficial</small>
+        </div>
+      </div>
+      <button type="button" class="sm-close" id="smClose" aria-label="Fechar destaque">×</button>
+    </div>
+    <img id="smImg" src="assets/img/baldes-dupla.jpg" alt="">
+    <div class="sm-foot">
+      <p id="smCap"></p>
+      <a href="#montar-balde" id="smCta" class="btn btn-gold btn-sm">Quero experimentar →</a>
+    </div>
+    <button type="button" class="sm-zone sm-prev" id="smPrev" aria-label="Anterior"></button>
+    <button type="button" class="sm-zone sm-next" id="smNext" aria-label="Próximo"></button>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button type="button" class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <button type="button" class="lb-prev" id="lbPrev" aria-label="Foto anterior">‹</button>
+  <figure>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+    <div class="lb-actions">
+      <a href="#" id="lbWaLink" class="btn btn-gold btn-sm" target="_blank" rel="noopener">Quero pedir este produto →</a>
+    </div>
+  </figure>
+  <button type="button" class="lb-next" id="lbNext" aria-label="Próxima foto">›</button>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- BOTÕES FLUTUANTES -->
+<button type="button" class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+<a href="#" class="wa-float wa-direct" aria-label="Chamar no WhatsApp (14) 99749-3970">
+  <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.4.7 4.7 1.9 6.7L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-3.9-.6-5.6-1.6l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.7S21.9 26.2 16 26.2zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script src="app.js"></script>
+</body>
+</html>
